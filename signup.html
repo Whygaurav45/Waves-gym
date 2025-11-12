@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waves Gym</title>
+    <link rel="stylesheet" href="CSS/signup.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header Navigation -->
+    <nav>
+        <h2><a href="gym_main.html" target="_blank">WAVES GYM</a></h2>
+        <span>
+            <div class="head">
+                <a href="gym_main.html">Home</a>
+                <a href="personal_training.html">Personal Training</a>
+                <a href="#">Join Us</a>
+                <a href="aboutUs.html">About Us</a>
+            </div>
+        </span>
+        <div class="logo">
+            <span>
+                <a href="#">Sign Up</a>
+                <a href="login.html">Sign In</a>
+                <a href="contact_us.html">Contact Us</a>
+            </span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>1 DAY FREE GUEST PASS</h1>
+        </div>
+    </section>
+
+    <!-- Membership Offer Section -->
+    <section class="membership-section">
+        <h1>Celebrate <span>#21Years</span> of Fitness Excellence!</h1>
+        <p class="sub-text">Unleash your potential with Mumbai’s premier fitness destination – Limited Time Only!</p>
+    </section>
+
+
+
+    <!-- Signup + Free Trial Section -->
+    <!-- Signup + Free Trial Section -->
+    <section class="signup-free-section">
+        <div class="signup-left">
+            <h2>Claim Your Free Pass Now</h2>
+            <form class="signup-form" id="signupForm">
+                <input type="text" id="fname" placeholder="First Name" required>
+                <input type="text" id="lname" placeholder="Last Name" required>
+                <input type="email" id="email" placeholder="Email" required>
+                <input type="tel" id="mobile" placeholder="Mobile" required>
+                <input type="text" id="username" placeholder="Username" required>
+                <input type="password" id="password" placeholder="Password" required>
+                <button type="submit">Get My Pass</button>
+            </form>
+            <!-- Benefits List -->
+            <div class="benefits-list">
+                <h3>Why Join Waves Gym?</h3>
+                <ul>
+                    <li>✔ State-of-the-art fitness equipment</li>
+                    <li>✔ Certified personal trainers</li>
+                    <li>✔ Group classes: Yoga, Zumba, HIIT & more</li>
+                    <li>✔ Flexible membership plans</li>
+                    <li>✔ Clean, safe & motivating environment</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="signup-right">
+            <img src="Images/ChatGPT Image Aug 15, 2025, 08_13_30 PM.png" alt="Work It" class="workit-img">
+            <div class="free-trial-text">
+                <h2>FREE TRIAL</h2>
+                <p>Call us on <strong>+91 99200 84402</strong> to book your Free Day Pass at Waves Gym.</p>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        document.getElementById("signupForm").addEventListener("submit", function (e) {
+            e.preventDefault();
+
+
+            let fname = document.getElementById("fname").value;
+            let lname = document.getElementById("lname").value;
+            let email = document.getElementById("email").value;
+            let mobile = document.getElementById("mobile").value;
+            let username = document.getElementById("username").value;
+            let password = document.getElementById("password").value;
+
+            localStorage.setItem("fname", fname);
+            localStorage.setItem("lname", lname);
+            localStorage.setItem("email", email);
+            localStorage.setItem("mobile", mobile);
+
+            localStorage.setItem("username", username);
+            localStorage.setItem("password", password)
+            alert("Signup Successful! You can now login.");
+            window.location.href = "login.html";
+        });
+
+    </script>
+
+
+</body>
+
+</html>

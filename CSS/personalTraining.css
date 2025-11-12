@@ -1,0 +1,203 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Oswald', sans-serif;
+  background-color: black;
+  color: white;
+}
+
+/* ===== NAVIGATION ===== */
+nav {
+  background-color: rgb(16, 6, 6);
+  padding: 20px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;  /* 👈 changed */
+  width: 100%;
+}
+
+nav h2 a {
+  color: #FF3F0C;
+  text-decoration: none;
+  font-size: 25px;
+  font-weight: 600;
+}
+.head {
+  display: flex;
+  gap: 50px;
+  font-size: 20px;
+  font-weight: 600;
+}
+.head a {
+  color: white;
+  text-decoration: none;
+}
+.head a:hover {
+  color: #FF3F0C;
+  transform: translateY(-5px);
+}
+.logo span {
+  display: flex;
+  gap: 20px;
+}
+.logo span a {
+  color: white;
+  font-size: 20px;
+}
+.logo span a:hover {
+  color: #FF3F0C;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+  width: 100%;
+  height: 50vh; 
+  background: url('https://images.pexels.com/photos/414029/pexels-photo-414029.jpeg') no-repeat center center;
+  background-size: 100% 100%;  /* force stretch — no crop, no gap */
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+
+.hero-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+}
+
+.hero-content h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #FF3F0C;
+}
+
+.hero-content h3 {
+  font-size: 1.2rem;
+  margin-top: 8px;
+}
+
+
+/* ===== CAROUSEL ===== */
+.carousel-section {
+  background: #111;
+  padding: 50px 0;
+}
+.carousel {
+  width: 90%;
+  margin: auto;
+  overflow: hidden;
+  position: relative;
+}
+.slide-track {
+  display: flex;
+  animation: scroll 20s linear infinite;
+}
+.slide {
+  min-width: 300px;
+  margin: 0 10px;
+}
+.slide img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ===== INFO SECTION ===== */
+.info-section {
+  padding: 50px 20px;
+  background: white;
+  color: black;
+  text-align: center;
+}
+.info-section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #FF3F0C;
+}
+.info-section p {
+  max-width: 800px;
+  margin: 10px auto;
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+/* ===== TRAINER & GUIDES SECTION ===== */
+.trainer-guides-section {
+  background: #111;
+  color: white;
+  padding: 70px 20px;
+}
+
+.trainer-guides-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* LEFT SIDE (Guides) */
+.guides {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+.guide-box {
+  background: #1a1a1a;
+  padding: 20px;
+  border-left: 5px solid #FF3F0C;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(255, 63, 12, 0.3);
+}
+.guide-box h3 {
+  color: #FF3F0C;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+.guide-box p {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* RIGHT SIDE (Trainer) */
+.trainer-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.trainer-photo img {
+  max-width: 300px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0px 5px 15px rgba(255, 63, 12, 0.4);
+}
+.trainer-text h2 {
+  font-size: 2rem;
+  color: #FF3F0C;
+  margin-bottom: 15px;
+}
+.trainer-text p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}

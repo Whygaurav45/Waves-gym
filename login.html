@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Waves Gym Login</title>
+  <link rel="stylesheet" href="CSS/signin.css">
+</head>
+
+<body>
+
+  <nav>
+    <h2><a href="" target="_blank">WAVES GYM</a></h2>
+
+    <span>
+      <div class="head">
+        <a href="gym_main.html">Home</a>
+        <a href="personal_training.html">Personal Traning</a>
+        <a href="#">Join US</a>
+        <a href="aboutUs.html">About US</a>
+      </div>
+    </span>
+    <div class="logo">
+      <span>
+        <a href="signup.html">SignUP</a>
+        <a href="login.html">SignIN</a>
+        <a href="contact_us.html">Contact US</a>
+      </span>
+    </div>
+  </nav>
+
+
+  <div class="login-container">
+    <div class="login-left">
+      <h1>Waves Gym</h1>
+      <p class="tagline">Your Fitness Journey Starts Here</p>
+
+      <form class="login-form" id="loginForm">
+        <h2>Member Login</h2>
+        <div class="input-group">
+          <input type="text" id="loginUsername" placeholder="Username" required>
+        </div>
+        <div class="input-group">
+          <input type="password" id="loginPassword" placeholder="Password" required>
+        </div>
+        <button type="submit" class="btn">Login</button>
+      </form>
+    </div>
+
+    <div class="login-right">
+      <div class="overlay">
+        <h2>Train Hard</h2>
+        <p>Push your limits. Achieve your goals.</p>
+      </div>
+    </div>
+  </div>
+
+  
+  <script>
+  document.getElementById("loginForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    let loginUsername = document.getElementById("loginUsername").value;
+    let loginPassword = document.getElementById("loginPassword").value;
+
+    let stored_username = localStorage.getItem("username");
+    let stored_password = localStorage.getItem("password");
+
+    if (loginUsername === stored_username && loginPassword === stored_password) {
+      alert("Login Successful!");
+      localStorage.setItem("isLoggedIn", "true"); // ✅ store login status
+      window.location.href = "gym_main.html";     // ✅ redirect to main page instead of profile
+    } else {
+      alert("Invalid username or password.");
+    }
+  });
+</script>
+
+
+</body>
+
+</html>

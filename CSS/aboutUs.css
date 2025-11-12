@@ -1,0 +1,262 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Go Bold", sans-serif;
+  background-color: white;
+  color: black;
+  line-height: 1.6;
+}
+
+/* ===== NAVBAR ===== */
+nav {
+  background-color: rgb(16, 6, 6);
+  padding: 20px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;  /* ✅ Now scrolls with content */
+  width: 100%;
+}
+
+
+nav h2 a {
+  color: #FF3F0C;
+  text-decoration: none;
+  font-size: 25px;
+  font-weight: 600;
+}
+
+.head {
+  font-size: 20px;
+  font-weight: 600;
+  display: flex;
+  gap: 50px;
+}
+
+.head a {
+  color: white;
+  text-decoration: none;
+  transition: transform 0.3s ease;
+}
+
+.head a:hover {
+  color: #FF3F0C;
+  transform: translateY(-5px);
+  cursor: pointer;
+}
+
+.logo span {
+  display: flex;
+  gap: 20px;
+}
+
+.logo span a {
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 600;
+  padding: 10px;
+  border-radius: 5px;
+  transition: transform 0.3s ease;
+}
+
+.logo span a:hover {
+  color: #FF3F0C;
+  transform: translateY(-5px);
+}
+
+/* ===== HERO SECTION ===== */
+.container {
+  background-image: url('../Images/mainphoto1.jpg');
+  height: 100vh;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  padding-left: 60px;
+  color: white;
+  padding-top: 80px;
+}
+
+
+.contain h1 {
+  font-size: 96px;
+  text-transform: uppercase;
+  font-style: italic;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+.contain h1 span {
+  color: #FF3F0C;
+}
+
+.contain a {
+  display: inline-block;
+  margin-top: 20px;
+  font-size: 32px;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+
+.contain a:hover {
+  color: #FF3F0C;
+}
+
+/* ===== ABOUT US SECTION ===== */
+.section3 {
+  padding: 100px 60px;
+  background-color: #fff;
+  margin-top: -50px;
+}
+
+.sub-section3 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 50px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.sub-section3 img {
+  width: 400px;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.sub1-section3 {
+  flex: 1;
+  padding: 20px;
+}
+
+.hh2 {
+  font-size: 36px;
+  color: #FF3F0C;
+  text-transform: uppercase;
+  font-style: italic;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.para1 {
+  font-size: 18px;
+  color: #444;
+  margin-bottom: 10px;
+}
+
+.para2 {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 15px;
+  line-height: 28px;
+}
+
+.sec3button {
+  margin-top: 30px;
+}
+
+.joinbuttonsec3 {
+  padding: 15px 40px;
+  background-color: #FF3F0C;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-transform: uppercase;
+  font-style: italic;
+  transition: all 0.3s ease;
+}
+
+.joinbuttonsec3:hover {
+  background-color: black;
+  color: white;
+  transform: translateY(-3px);
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background: linear-gradient(to bottom, #111, #000);
+  color: white;
+  padding: 40px 20px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-section {
+  flex: 1 1 250px;
+  margin: 15px;
+}
+
+.footer-logo {
+  max-width: 180px;
+  margin-bottom: 15px;
+}
+
+.footer-section h3 {
+  color: #ff4b00;
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.footer-section p {
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 8px;
+}
+
+.footer-section ul li a {
+  text-decoration: none;
+  color: #ccc;
+  transition: color 0.3s;
+}
+/* Social Icons Container */
+.social-icons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.social-icons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: #ff4d00; /* Orange */
+  color: #ffffff;
+  border-radius: 8px;
+  font-size: 18px;
+  text-decoration: none;
+  transition: transform 0.3s ease;
+}
+
+.social-icons a:hover {
+  transform: scale(1.1);
+  background-color: #e63e00; /* Darker orange on hover */
+}

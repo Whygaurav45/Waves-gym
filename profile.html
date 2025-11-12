@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Waves Gym - Profile</title>
+  <link rel="stylesheet" href="CSS/profile.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <h2><a href="gym_main.html">WAVES GYM</a></h2>
+    <div class="menu">
+      <a href="gym_main.html">Home</a>
+      <a href="personal_training.html">Personal Training</a>
+      <a href="aboutUs.html">About Us</a>
+      <a href="contact_us.html">Contact Us</a>
+      <a href="#" id="logoutBtn">Logout</a>
+    </div>
+  </nav>
+
+  <!-- Profile Container -->
+  <div class="profile-container">
+    <h1>Welcome, <span id="displayUsername"></span> 👋</h1>
+    <div class="profile-card">
+      <h2>Your Profile Details</h2>
+      <p><strong>First Name:</strong> <span id="displayFname"></span></p>
+      <p><strong>Last Name:</strong> <span id="displayLname"></span></p>
+      <p><strong>Email:</strong> <span id="displayEmail"></span></p>
+      <p><strong>Mobile:</strong> <span id="displayMobile"></span></p>
+      <p><strong>Username:</strong> <span id="displayUser"></span></p>
+    </div>
+  </div>
+
+  <script>
+    // ✅ Check if user is logged in
+    let loggedIn = localStorage.getItem("isLoggedIn");
+    if (!loggedIn || loggedIn !== "true") {
+      alert("Please login first!");
+      window.location.href = "login.html";
+    }
+
+    // ✅ Get user data from localStorage
+    document.getElementById("displayUsername").innerText = localStorage.getItem("username");
+    document.getElementById("displayFname").innerText = localStorage.getItem("fname");
+    document.getElementById("displayLname").innerText = localStorage.getItem("lname");
+    document.getElementById("displayEmail").innerText = localStorage.getItem("email");
+    document.getElementById("displayMobile").innerText = localStorage.getItem("mobile");
+    document.getElementById("displayUser").innerText = localStorage.getItem("username");
+
+    // ✅ Logout
+    document.getElementById("logoutBtn").addEventListener("click", function () {
+      localStorage.setItem("isLoggedIn", "false");
+      alert("You have logged out successfully.");
+      window.location.href = "login.html";
+    });
+  </script>
+
+</body>
+</html>

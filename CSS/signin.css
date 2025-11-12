@@ -1,0 +1,214 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Oswald', sans-serif;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to right, #14142B, #3B1E77, #561496);
+}
+
+.login-container {
+  display: flex;
+  width: 900px;
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+}
+
+.login-left, .login-right {
+  flex: 1;
+}
+
+.login-left {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-left h1 {
+  font-size: 2.5rem;
+  color: #14142B;
+}
+
+.tagline {
+  margin: 10px 0 30px;
+  font-size: 1rem;
+  color: #555;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-form h2 {
+  margin-bottom: 20px;
+  color: #3B1E77;
+}
+
+.input-group {
+  margin-bottom: 15px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.input-group input:focus {
+  border-color: #561496;
+  outline: none;
+}
+
+.btn {
+  padding: 12px;
+  background: linear-gradient(to right, #3B1E77, #561496);
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: linear-gradient(to right, #561496, #3B1E77);
+}
+
+.signup-link {
+  margin-top: 15px;
+  font-size: 0.9rem;
+}
+
+.signup-link a {
+  color: #3B1E77;
+  text-decoration: none;
+}
+
+.signup-link a:hover {
+  text-decoration: underline;
+}
+
+.login-right {
+  background: url('https://images.pexels.com/photos/1552249/pexels-photo-1552249.jpeg') center/cover no-repeat;
+  position: relative;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(20, 20, 43, 0.6);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.overlay h2 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.overlay p {
+  font-size: 1.1rem;
+}
+
+    
+
+nav{
+    background-color: rgb(16, 6, 6);
+    padding: 20px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000; /* Ensures nav stays on top */
+   
+}
+nav h2{
+    font-size: 20px;
+    gap: 10px;
+    letter-spacing: 1px;
+}
+nav h2 a{
+    color: #FF3F0C;
+    text-decoration: none;
+    letter-spacing: 1px;
+    font-size: 25px;
+    font-weight: 600;
+   
+
+}
+ nav span{
+    font-size: 25px;
+    gap: 20px;
+}
+.head{
+    font-size: 20px;
+    font-weight: 600;
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    
+  
+}
+.head a{
+    color:white;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+.head a:hover{
+    color:  #FF3F0C;
+    cursor: pointer;
+    border: none;
+    transform: translateY(-5px);
+    
+}
+.logo{
+    font-size: 20px;
+    gap: 10px;
+    
+}
+.logo span{
+    gap: 20px;
+    font-size: 20px;
+     display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+
+}
+.logo span a{
+    color: white;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+    padding: 10px 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: 600;
+}
+.logo span a:hover{
+   color: #FF3F0C ;
+   transform: translateY(-5px);
+}

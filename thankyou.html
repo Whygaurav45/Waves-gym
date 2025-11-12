@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thank You - Waves Gym</title>
+  <link rel="stylesheet" href="CSS/style.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Open Sans', sans-serif;
+      color: white;
+      text-align: center;
+      
+    }
+
+    /* Background gym image for Thank You */
+    .thankyou-section {
+      height: 100vh;
+      background: url('interior_new1.jpg') no-repeat center center/cover;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+
+    /* Dark overlay */
+    .thankyou-section::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+      background: rgba(0, 0, 0, 0.6);
+      z-index: 0;
+    }
+
+    .thankyou-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .thankyou-content h1 {
+      font-size: 60px;
+      font-weight: bold;
+      margin-bottom: 20px;
+      color: #ff6600;
+    }
+
+    .thankyou-content p {
+      color: white;
+      font-size: 22px;
+    }
+
+    /* Navbar */
+    nav {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(0, 0, 0, 0.8);
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 2;
+    }
+
+    /* Center "Home" */
+    .nav-center {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .nav-center a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    .nav-center a:hover {
+      color: #ff6600;
+    }
+
+    /* Right side Waves Gym */
+    .nav-right h2 a {
+      color: #ff6600;
+      text-decoration: none;
+    }
+
+    /* Info Section */
+    .info-section {
+      background: black;
+     
+      padding: 80px 15%;
+      text-align: left;
+    }
+
+    .info-section h2 {
+      font-size: 40px;
+      font-weight: 800;
+      margin-bottom: 20px;
+      color: #ff6600;
+     
+    }
+
+    .info-section p {
+      font-size: 18px;
+      line-height: 1.6;
+      color: white;
+    }
+
+    .info-section ul {
+      margin-top: 10px;
+      margin-bottom: 20px;
+      color: white;
+    }
+
+    .info-section li {
+      font-size: 18px;
+      margin-bottom: 8px;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- ✅ Navbar -->
+  <nav>
+    <div class="nav-center">
+      <a href="gym_main.html">Home</a>
+    </div>
+
+    <div class="nav-right">
+      <h2><a href="gym_main.html">WAVES GYM</a></h2>
+    </div>
+  </nav>
+
+  <!-- ✅ First Section: Thank You -->
+  <section class="thankyou-section">
+    <div class="thankyou-content">
+      <h1 id="thankMessage">THANK YOU</h1>
+      <p>We will contact you shortly.</p>
+    </div>
+  </section>
+
+  <!-- ✅ Second Section: Info -->
+  <section class="info-section">
+    <h2>WELCOME TO WAVES GYM</h2>
+    <p>Thanks for filling out the request at Waves Gym. We are thrilled you have taken this step to get on to your path to total fitness.</p>
+
+    <p><strong>Our operating hours are:</strong></p>
+    <ul>
+      <li>Monday to Saturday, 6.00 am to 12.00 am.</li>
+      <li>Sunday 6:00 am to 10:00 pm.</li>
+    </ul>
+  </section>
+
+  <script>
+    // ✅ Show Thank You + Username if available
+    let username = localStorage.getItem("username");
+    if (username) {
+      document.getElementById("thankMessage").innerText = `THANK YOU ${username}`;
+    }
+  </script>
+
+</body>
+</html>

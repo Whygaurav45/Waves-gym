@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Wave Gym</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: grey;
+      color: #111;
+    }
+
+    /* NAVBAR */
+    nav {
+       background-color: rgb(16, 6, 6);
+      padding: 20px 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      box-shadow: 0 2px 15px rgba(0,0,0,0.6);
+    }
+    nav h2 a {
+      color: #FF3F0C;
+      text-decoration: none;
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+    .head a, .logo span a {
+      color: #fff;
+      margin: 0 12px;
+      text-decoration: none;
+      transition: 0.3s;
+      font-weight: 500;
+    }
+    .head a:hover, .logo span a:hover {
+      color: #FF3F0C;
+      transform: translateY(-3px);
+    }
+
+    /* CONTACT HERO */
+    .contact-section {
+      text-align: center;
+      padding: 120px 20px 60px;
+      background-color: grey;
+    }
+    .contact-section h1 {
+      font-size: 52px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: #FF3F0C;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+    }
+    .contact-section p {
+      font-size: 18px;
+      color: #111;
+      margin-bottom: 50px;
+    }
+
+    /* INFO GRID */
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .info-card {
+      background: linear-gradient(145deg, #1f1f1f, #2c003e);
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+      transition: 0.3s;
+    }
+    .info-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 25px rgba(255,63,12,0.6);
+    }
+    .info-card h2 {
+      color: #9d4edd;
+      margin-bottom: 12px;
+      font-size: 20px;
+    }
+    .info-card p {
+      margin: 6px 0;
+      color: #ddd;
+      font-size: 16px;
+    }
+
+    /* SOCIAL LINKS */
+    .social-links {
+      margin-top: 35px;
+    }
+    .social-links h2 {
+      color: #9d4edd;
+    }
+    .social-links a {
+      color: #111;
+      margin: 0 12px;
+      text-decoration: none;
+      font-size: 20px;
+      transition: 0.3s;
+    }
+    .social-links a:hover {
+      color: #FF3F0C;
+    }
+
+    /* CTA */
+    .cta {
+      margin-top: 60px;
+    }
+    .cta a {
+      background: linear-gradient(45deg, #FF3F0C, #9d4edd);
+      color: #fff;
+      padding: 14px 35px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .cta a:hover {
+      background: linear-gradient(45deg, #9d4edd, #FF3F0C);
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <h2><a href="gym_main.html">WAVES GYM</a></h2>
+    <span class="head">
+      <a href="gym_main.html">Home</a>
+      <a href="personal_training.html">Personal Training</a>
+      <a href="joinUs.html">Join Us</a>
+      <a href="aboutUs.html">About Us</a>
+    </span>
+    <div class="logo">
+      <span>
+        <a href="signup.html">Sign Up</a>
+        <a href="login.html">Sign In</a>
+        <a href="contact_us.html">Contact Us</a>
+      </span>
+    </div>
+  </nav>
+
+  <section class="contact-section">
+    <h1>Contact Us</h1>
+    <p>We’d love to hear from you! Reach out to us anytime.</p>
+
+    <div class="info-grid">
+      <div class="info-card">
+        <h2>📍 Address</h2>
+        <p>Wave Gym, Mumbai</p>
+      </div>
+      <div class="info-card">
+        <h2>📞 Phone</h2>
+        <p>+91 9876543210</p>
+      </div>
+      <div class="info-card">
+        <h2>📧 Email</h2>
+        <p>info@wavegym.com</p>
+      </div>
+      <div class="info-card">
+        <h2>🕒 Hours</h2>
+        <p>Mon – Fri: 6:00 AM – 10:00 PM</p>
+        <p>Sat – Sun: 7:00 AM – 9:00 PM</p>
+      </div>
+    </div>
+
+    <div class="social-links">
+      <h2>Follow Us</h2>
+      <a href="#">Instagram</a> |
+      <a href="#">Facebook</a> |
+      <a href="#">YouTube</a>
+    </div>
+
+    <div class="cta">
+      <a href="signup.html">Join Today</a>
+    </div>
+  </section>
+
+</body>
+</html>
